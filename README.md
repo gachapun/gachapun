@@ -98,22 +98,29 @@ dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fe
 </table>
 </div>
 
+---
+
 <div align="center">
-  <img src="https://gifcity.carrd.co/assets/images/gallery05/c9e3b7df.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
+  <img src="https://gifcity.carrd.co/assets/images/gallery295/07d05094.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
   &nbsp;&nbsp;
   <a href="https://github.com/gachapun">obligatory gachapun corner</a>
 </div>
-
+  <br>
 
 <div align="center">
 <table cellspacing="0" cellpadding="0">
 <tr>
 <td width="340" valign="top">
-I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS SHIP SO BAD. THIS IS MY HETSLOP. GO MY GACHAPUN CONTRIBUTIONS IVE PUBLISHED TO THE INTERNET. i really dont play about gachapun</p>
+I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS SHIP SO BAD. THIS IS MY HETSLOP. i really dont play about gachapun</p>
 </td>
 </tr>
 </table>
 </div>
+
+<br>
+<div align="center">
+<img src="https://pbs.twimg.com/media/HMtcGV8aIAAvI_Z?format=jpg&name=large" width="30%"/>
+<br>
 
 ---
 
