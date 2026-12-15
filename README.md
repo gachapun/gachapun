@@ -82,21 +82,30 @@ HEY im sasha! i hang out in ponytown sometimes just to talk with anypony !!!!<br
     
 <br>  
 
-<div align="center">
-   <img src="https://64.media.tumblr.com/b69a30c658a73453fcacbf2d14db753d/27babd1e837c7407-b8/s100x200/334c755944778c35c74a496cb86360b1569cb11e.png" width="80" alt="stamp" />
-        <img src="https://64.media.tumblr.com/f6e18e2421e80eabfe278218809be10a/868a6051e466b5e6-1b/s100x200/7222c67c978a02ac6d3471455d5b057dd03ebb31.gifv" width="80" alt="stamp" />
-        <img src="https://64.media.tumblr.com/f5ac3e63ec42d9b42a61ef6be6219f57/51513407471ed0ec-08/s250x400/65e918d9320e4ad25f5500dae8f90aeef2d30f94.gifv" width="80" alt="stamp" />
-</div>
-
-<div align="center">
-<table cellspacing="0" cellpadding="0">
-<tr>
-<td width="340" valign="top">
-dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fear and hunger, murder drones, tadc, resident evil, dol, project hail mary, iron lung, sonic, final space, inside job, splatoon, pokemon, starters, zelda, kirby, league of legends</p>
-</td>
-</tr>
-</table>
-</div>
+<p align="center">
+<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/0/08/Dandy%27s_World_Icon.png/revision/latest/scale-to-width-down/250?cb=20250210215037" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://preview.redd.it/my-submission-for-the-fear-and-hunger-icon-contest-this-v0-wtlr7xodpf6b1.png?auto=webp&s=4690e2479aa124864922e811bd5b8df506c5dd24" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://staticdelivery.nexusmods.com/mods/3333/images/7/7-1607466256-704411499.png" width="50"></a>
+&nbsp;
+ <a href="https://github.com/gachapun"><img src="https://images.steamusercontent.com/ugc/10505509285409609114/682A102FB2D2D94752F5003FD1B0FDC01991ABA4/" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://wiki.leagueoflegends.com/en-us/images/League_of_Legends_Icon.png?3c899" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://pbs.twimg.com/profile_images/1362181435151458306/PL_AFPer_400x400.jpg" width="50"></a>
+<br><br>
+<a href="https://github.com/gachapun"><img src="https://cdn.pixabay.com/photo/2019/11/27/14/06/pokemon-4657023_1280.png" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/characters/images/5/5c/Kirby.png/revision/latest/scale-to-width-down/250?cb=20220927230643" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/71bd4b4f-ffa4-43db-afa4-cbd1a788d388/dge68am-ccb423c5-43c8-4985-aa86-0f22ab7b3bfe.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83MWJkNGI0Zi1mZmE0LTQzZGItYWZhNC1jYmQxYTc4OGQzODgvZGdlNjhhbS1jY2I0MjNjNS00M2M4LTQ5ODUtYWE4Ni0wZjIyYWI3YjNiZmUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Rj8JbUSUdZ_M7kzbdGKODuNw_YWd07Tq6UAQWyaZfow" width="50"></a>
+&nbsp;
+ <a href="https://github.com/gachapun"><img src="https://images.squarespace-cdn.com/content/v1/61e9c247ef6438235e0b91db/15c3ee32-4edc-4624-9028-dd2f05d8947e/Season_MonkieKid_Icon_Large.png" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/final-space/images/1/10/Mooncake_apperance.png/revision/latest?cb=20211114035849" width="50"></a>
+&nbsp;
+<a href="https://github.com/gachapun"><img src="https://static.wikia.nocookie.net/logopedia/images/4/42/Deltarune_Icon.png/revision/latest?cb=20250625121436" width="50"></a>
 
 ---
 
