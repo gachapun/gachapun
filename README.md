@@ -75,7 +75,7 @@ INT PLS! but just be aware i might be offtab so whisper, just in case?
   <hr />
 
   <details>
- <summary align="center">
+<summary align="center">
        &nbsp;&nbsp; <img src="https://gifcity.carrd.co/assets/images/gallery13/457fe0c3.gif?v=3fc8f5cd" width="20" alt="icon" />&nbsp;&nbsp;    
           <b>interests</b></summary>
 
@@ -93,6 +93,23 @@ INT PLS! but just be aware i might be offtab so whisper, just in case?
 <tr>
 <td width="340" valign="top">
 dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fear and hunger, murder drones, tadc, resident evil, dol, project hail mary, iron lung, sonic, final space, inside job, splatoon, pokemon, starters, zelda, kirby, league of legends</p>
+</td>
+</tr>
+</table>
+</div>
+
+<div align="center">
+  <img src="https://gifcity.carrd.co/assets/images/gallery05/c9e3b7df.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/gachapun">obligatory gachapun corner</a>
+</div>
+
+
+<div align="center">
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td width="340" valign="top">
+I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS SHIP SO BAD. THIS IS MY HETSLOP. GO MY GACHAPUN CONTRIBUTIONS IVE PUBLISHED TO THE INTERNET. i really dont play about gachapun</p>
 </td>
 </tr>
 </table>
