@@ -100,6 +100,23 @@ dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fe
 
 ---
 
+
+
+<div align="center">
+  <img src="https://gifcity.carrd.co/assets/images/gallery13/b09ca980.gif?v=3fc8f5cd" width="25" alt="icon" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/gachapun">music i like !!!</a>
+</div>
+<br>
+<p align="center">
+<a href="https://open.spotify.com/track/5yaEx1flpZmNBiPyAT8iUx?si=2883e62f063c4d75"><img src="https://i.scdn.co/image/ab67616d0000b27343c9784aec1d1ceb84e8383a" width="100"></a>
+&nbsp;
+<a href="https://open.spotify.com/track/6MCYfUWQixdULHVaDm4Hgo?si=7e8df6a71a0442f9"><img src="https://i.scdn.co/image/ab67616d00001e02cd4a595ef20e19689e5f1122" width="100"></a>
+&nbsp;
+<a href="https://open.spotify.com/track/6G0XriJRNB2Ea1wKcBbvWh?si=9149dfbad683422c"><img src="https://f4.bcbits.com/img/a4222893935_10.jpg" width="100"></a>
+
+---
+
 <div align="center">
   <img src="https://gifcity.carrd.co/assets/images/gallery295/07d05094.gif?v=3fc8f5cd" width="20" height="20" alt="icon" />
   &nbsp;&nbsp;
@@ -122,22 +139,6 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
 <img src="https://pbs.twimg.com/media/HMtcGV8aIAAvI_Z?format=jpg&name=large" width="30%"/>
 <br>
 
----
-
-
-
-<div align="center">
-  <img src="https://gifcity.carrd.co/assets/images/gallery13/b09ca980.gif?v=3fc8f5cd" width="25" alt="icon" />
-  &nbsp;&nbsp;
-  <a href="https://github.com/gachapun">music i like !!!</a>
-</div>
-<br>
-<p align="center">
-<a href="https://open.spotify.com/track/5yaEx1flpZmNBiPyAT8iUx?si=2883e62f063c4d75"><img src="https://i.scdn.co/image/ab67616d0000b27343c9784aec1d1ceb84e8383a" width="100"></a>
-&nbsp;
-<a href="https://open.spotify.com/track/6MCYfUWQixdULHVaDm4Hgo?si=7e8df6a71a0442f9"><img src="https://i.scdn.co/image/ab67616d00001e02cd4a595ef20e19689e5f1122" width="100"></a>
-&nbsp;
-<a href="https://open.spotify.com/track/6G0XriJRNB2Ea1wKcBbvWh?si=9149dfbad683422c"><img src="https://f4.bcbits.com/img/a4222893935_10.jpg" width="100"></a>
 
 
 
