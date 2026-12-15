@@ -16,7 +16,7 @@
 
 
 <div align="center">
-<img src="https://ssb.wiki.gallery/images/4/4b/SSBU_spirit_Marx_%28True_Form%29.png" width="40%"/>
+<img src="https://i.pinimg.com/736x/78/b9/84/78b984dce49b54ad251c99675fe87c68.jpg" width="40%"/>
 <br><br>
 <img src="https://gifcity.carrd.co/assets/images/gallery294/58000a7d.gif?v=3fc8f5cd" width="23" alt="icon" />
 &nbsp;
