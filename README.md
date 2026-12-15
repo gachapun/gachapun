@@ -105,7 +105,7 @@ dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fe
 <div align="center">
   <img src="https://gifcity.carrd.co/assets/images/gallery13/b09ca980.gif?v=3fc8f5cd" width="25" alt="icon" />
   &nbsp;&nbsp;
-  <a href="https://github.com/gachapun">music i like !!!</a>
+  <a href="https://github.com/gachapun">da playlist !!!</a>
 </div>
 <br>
 <p align="center">
@@ -114,6 +114,13 @@ dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fe
 <a href="https://open.spotify.com/track/6MCYfUWQixdULHVaDm4Hgo?si=7e8df6a71a0442f9"><img src="https://i.scdn.co/image/ab67616d00001e02cd4a595ef20e19689e5f1122" width="100"></a>
 &nbsp;
 <a href="https://open.spotify.com/track/6G0XriJRNB2Ea1wKcBbvWh?si=9149dfbad683422c"><img src="https://f4.bcbits.com/img/a4222893935_10.jpg" width="100"></a>
+<br>
+<p align="center">
+<a href="https://open.spotify.com/track/7MRDg3WyBuOO2dA7mn1IYV"><img src="https://i.scdn.co/image/ab67616d0000b273b15e5bdd320d37a69835238f" width="100"></a>
+&nbsp;
+<a href="https://open.spotify.com/track/52NyS9s5TgkImL4VnRmENh?si=078ce2fe0a7b4828"><img src="https://i.scdn.co/image/ab67616d0000b2734939b32ee146b21f04d47cff" width="100"></a>
+&nbsp;
+<a href="https://music.youtube.com/watch?v=lTx3G6h2xyA&si=ZQN9htOYdK3bSVUY&drli=1"><img src="https://static.wikia.nocookie.net/madeon/images/d/d2/Pop_Culture.jpg/revision/latest?cb=20161026164446" width="100"></a>
 
 ---
 
