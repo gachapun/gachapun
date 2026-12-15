@@ -132,6 +132,11 @@ dandys world, gravity falls, lego monkie kid, deltarune, deadlock, cyberpunk, fe
   <br>
 
 <div align="center">
+<img src="https://pbs.twimg.com/media/HMtcGV8aIAAvI_Z?format=jpg&name=large" width="30%"/>
+<br>
+<br>
+
+<div align="center">
 <table cellspacing="0" cellpadding="0">
 <tr>
 <td width="340" valign="top">
@@ -140,11 +145,6 @@ I REALLY LOVE GACHAPUN BRU I DONT CARE WHAT ANYONE SAYS I SELF PROJECT ONTO THIS
 </tr>
 </table>
 </div>
-
-<br>
-<div align="center">
-<img src="https://pbs.twimg.com/media/HMtcGV8aIAAvI_Z?format=jpg&name=large" width="30%"/>
-<br>
 
 
 
